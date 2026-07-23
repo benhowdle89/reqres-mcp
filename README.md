@@ -21,7 +21,7 @@ Free tier needs no key (100 req/day, 3 scenarios). For chains, trajectories, and
 **Claude Code**
 
 ```bash
-claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y @reqres-mcp/server
+claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y reqres-mcp
 ```
 
 **Cursor** (`.cursor/mcp.json`)
@@ -31,7 +31,7 @@ claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y @reqres-mcp/
   "mcpServers": {
     "reqres": {
       "command": "npx",
-      "args": ["-y", "@reqres-mcp/server"],
+      "args": ["-y", "reqres-mcp"],
       "env": { "REQRES_AGENT_KEY": "agt_your_key" }
     }
   }
@@ -43,7 +43,7 @@ claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y @reqres-mcp/
 ```json
 {
   "command": "npx",
-  "args": ["-y", "@reqres-mcp/server"],
+  "args": ["-y", "reqres-mcp"],
   "env": { "REQRES_AGENT_KEY": "agt_your_key" }
 }
 ```

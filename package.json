@@ -1,5 +1,5 @@
 {
-  "name": "@reqres-mcp/server",
+  "name": "reqres-mcp",
   "version": "0.1.0",
   "description": "MCP server for the ReqRes Agent Sandbox - a deterministic HTTP world for AI agents: seeded fixtures, failure scenarios, scripted chains, and replayable trajectories.",
   "license": "MIT",
