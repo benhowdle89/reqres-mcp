@@ -2,8 +2,6 @@
 
 MCP server for the [ReqRes Agent Sandbox](https://reqres.in/for/ai-agents) - a deterministic HTTP world for AI agents. Same seed, same world version, byte-identical responses: stable ground truth for practicing pagination, auth flows, failure handling, and recovery.
 
-**Package name note:** currently `reqres-mcp`; may publish under the `@reqres` npm scope - the install blocks below will be updated if so.
-
 ## Tools
 
 | Tool | What it does |
@@ -23,7 +21,7 @@ Free tier needs no key (100 req/day, 3 scenarios). For chains, trajectories, and
 **Claude Code**
 
 ```bash
-claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y reqres-mcp
+claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y @reqres-mcp/server
 ```
 
 **Cursor** (`.cursor/mcp.json`)
@@ -33,7 +31,7 @@ claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y reqres-mcp
   "mcpServers": {
     "reqres": {
       "command": "npx",
-      "args": ["-y", "reqres-mcp"],
+      "args": ["-y", "@reqres-mcp/server"],
       "env": { "REQRES_AGENT_KEY": "agt_your_key" }
     }
   }
@@ -45,7 +43,7 @@ claude mcp add reqres --env REQRES_AGENT_KEY=agt_your_key -- npx -y reqres-mcp
 ```json
 {
   "command": "npx",
-  "args": ["-y", "reqres-mcp"],
+  "args": ["-y", "@reqres-mcp/server"],
   "env": { "REQRES_AGENT_KEY": "agt_your_key" }
 }
 ```
