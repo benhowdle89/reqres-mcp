@@ -2,6 +2,8 @@
 
 MCP server for the [ReqRes Agent Sandbox](https://reqres.in/for/ai-agents) - a deterministic HTTP world for AI agents. Same seed, same world version, byte-identical responses: stable ground truth for practicing pagination, auth flows, failure handling, and recovery.
 
+**Looking for a backend for the apps you build?** That's the hosted ReqRes MCP server at `https://reqres.in/mcp`, with nothing to install. It gives the apps ChatGPT, Claude or your coding agent builds saved data and email sign-in, with no signup to start. Templates, an Agent Skill and a Claude Code plugin are in [benhowdle89/reqres-backend](https://github.com/benhowdle89/reqres-backend).
+
 ## Tools
 
 | Tool | What it does |
